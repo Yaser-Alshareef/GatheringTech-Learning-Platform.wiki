@@ -45,6 +45,5 @@ A modern web-based Learning Management System built with Node.js, Express, and M
 | Mongoose    | ODM for MongoDB                                 |
 | EJS         | Templating engine for rendering dynamic pages   |
 | Bootstrap   | Frontend styling                                |
-| Passport.js | User authentication via Google &                |
+| Passport.js | User authentication via Google                  |
 | Git & GitHub| Version control & team collaboration            |
-
