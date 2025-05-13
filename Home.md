@@ -41,7 +41,7 @@ A modern web-based Learning Management System built with Node.js, Express, and M
 |-------------|-------------------------------------------------|
 | Node.js     | Backend development                             |
 | Express.js  | Web framework for Node.js                       |
-| MongoDB     | Database for storing users, clubs, and events   |
+| MongoDB     | Database for storing users, Notes and Courses   |
 | Mongoose    | ODM for MongoDB                                 |
 | EJS         | Templating engine for rendering dynamic pages   |
 | Bootstrap   | Frontend styling                                |
